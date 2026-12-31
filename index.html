@@ -4,44 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andrew Ellis, software engineer and nonprofit co-founder</title>
-<meta name="description" content="Andrew Ellis is a computer science student at the University of Tennessee, a software engineer, and co-founder of the Technology Outreach Foundation.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="description" content="Andrew Ellis is a computer science student at the University of Tennessee, a software engineer, a game developer and co-founder of the Technology Outreach Foundation.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Gabarito:wght@500;700;800&display=swap">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Onest:wght@400;700&display=swap">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
-<a class="skip" href="#experience">Skip to experience</a>
-
+<body class="dig">
+<div class="first">
+<canvas id="tree" aria-hidden="true"></canvas>
 <header class="top">
-  <div class="wrap">
-    <div class="intro">
-      <img src="assets/andrew-ellis.jpg" width="400" height="400" alt="Andrew Ellis, smiling, in glasses, a grey plaid suit and a black tie.">
-      <div>
-        <h1>Andrew Ellis</h1>
-        <p class="lede">Software engineer and nonprofit co-founder. Computer science junior at the University of Tennessee, Knoxville, graduating May 2028. Looking for software engineering internships.</p>
-        <ul class="contact-links">
-          <li><a class="button" href="assets/Andrew-Ellis-Resume.pdf">Resume (PDF)</a></li>
-          <li><a href="mailto:aellis69@vols.utk.edu">aellis69@vols.utk.edu</a></li>
-          <li><a href="https://www.linkedin.com/in/andrew-ellis275">LinkedIn</a></li>
-          <li><a href="https://github.com/Puriti275">GitHub</a></li>
-        </ul>
-      </div>
-    </div>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="#stack">Tech stack</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-      </ul>
-    </nav>
-  </div>
+  <a class="name" href="#">Andrew Ellis</a>
+  <nav aria-label="Main"><a href="#tof">TOF</a><a href="#games">Games</a><a href="#content">Content</a><a href="#contact">Contact</a></nav>
+  <a class="hire" href="#work">Work and resume</a>
 </header>
-
+  <div class="labels">
+    <a class="label" data-g="tof" href="#tof">TOF</a>
+    <a class="label" data-g="games" href="#games">Games</a>
+    <a class="label" data-g="content" href="#content">Content</a>
+    <a class="label" data-g="base" href="#work">Work and resume</a>
+  </div>
+  <div class="root" id="root">
+    <h1>I use technology to help people and have fun.</h1>
+    <div class="root-side"><p>My work is the ground it all grows from.</p>
+    <p class="row"><a class="button" href="#work">Dig into my work</a><a href="#contact">Join my contact list</a><button class="button ghost" id="shake" type="button">Shake the tree</button></p></div>
+  </div>
+</div>
 <main>
-  <section id="stack" class="wrap section">
-    <h2>Tech stack</h2>
+<div class="soil" id="work" tabindex="-1">
+  <svg id="taproot" aria-hidden="true"></svg>
+  <nav class="soil-nav" aria-label="Work and resume"><a class="up" href="#">Back up to the tree</a><a href="#stack">Tech stack</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a class="button" href="assets/Andrew-Ellis-Resume.pdf">Resume (PDF)</a></nav>
+  <div class="layer who"><img class="face" src="assets/andrew-ellis.jpg" width="400" height="400" alt="Andrew Ellis, smiling, in glasses, a grey plaid suit and a black tie."><div><h2>Andrew Ellis</h2><p class="lede">Software engineer and nonprofit co-founder. Computer science junior at the University of Tennessee, Knoxville, graduating May 2028. Looking for software engineering internships.</p><p class="row"><a class="button" href="assets/Andrew-Ellis-Resume.pdf">Resume (PDF)</a><a href="mailto:aellis69@vols.utk.edu">Email</a><a href="https://www.linkedin.com/in/andrew-ellis275">LinkedIn</a><a href="https://github.com/Puriti275">GitHub</a></p></div></div>
+  <section id="stack" class="layer"><h2>Tech stack</h2>
     <ul class="logos">
       <li><img src="assets/logos/typescript.svg" width="48" height="48" alt="">TypeScript</li>
       <li><img src="assets/logos/react.svg" width="48" height="48" alt="">React</li>
@@ -56,13 +50,8 @@
       <li><img src="assets/logos/kubernetes.svg" width="48" height="48" alt="">Kubernetes</li>
       <li><img src="assets/logos/amazonwebservices.svg" width="48" height="48" alt="">AWS</li>
     </ul>
-    <p class="also">Also: JavaScript, SQL, HTML/CSS, Tailwind CSS, Material-UI, ShadCN, Recharts, Node.js, Express.js, SQL Server, MySQL, Stripe API, Azure, Vercel, GitHub Actions, NUnit, POSIX sockets, Unix</p>
-  </section>
-
-  <!-- EXPERIENCE and PROJECTS. To add one, copy an <article class="entry"> block.
-       Newest goes first. Two bullets at most, with the result in <strong>. -->
-  <section id="experience" class="wrap section">
-    <h2>Experience</h2>
+    <p class="also">Also: JavaScript, HTML/CSS, C, SQL, Tailwind CSS, Material-UI, ShadCN, Node.js, Express.js, SQL Server, MySQL, Vercel, GitHub Actions, Azure, Stripe API, POSIX sockets, Unix, Jupyter, Airtable</p></section>
+<section id="experience" class="layer"><h2>Experience</h2>
 
     <article class="entry">
       <div class="meta">
@@ -73,10 +62,10 @@
       </div>
       <div>
         <ul class="bullets">
-          <li>Lead a team <strong>grown from two founders to five</strong> that has given <strong>13 students</strong> laptops, ACT tutoring and college counseling</li>
-          <li>Rebuilt the website and <strong>migrated it from Vercel to AWS Lightsail</strong> with automated GitHub Actions deployments, cutting <strong>$590+ a year</strong> in software costs</li>
+          <li>Built and deployed a learning platform designed with our CTO for <strong>300 expected students</strong>, with AES-256 encryption and <strong>200+ automated tests</strong> on every pull request</li>
+          <li>Rebuilt the website on AWS Lightsail with <strong>releases that roll back if an update fails</strong>, cutting <strong>$590+ a year</strong> in software costs</li>
         </ul>
-        <p class="stack">Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Stripe, AWS Lightsail, GitHub Actions</p>
+        <p class="stack">Next.js, React, TypeScript, PostgreSQL, Stripe, AWS Lightsail, GitHub Actions</p>
       </div>
     </article>
 
@@ -108,26 +97,22 @@
         </ul>
         <p class="stack">Next.js, TypeScript, Recharts, Auth.js, Airtable API</p>
       </div>
-    </article>
-  </section>
-
-  <section id="projects" class="wrap section">
-    <h2>Projects</h2>
+    </article></section>
+<section id="projects" class="layer"><h2>Projects</h2>
 
     <article class="entry">
       <div class="meta">
-        <h3>Balls, a mobile roguelite</h3>
-        <p class="role">In progress</p>
+        <h3>Ballistic, a browser and mobile roguelite</h3>
+        <p class="role">In iOS beta</p>
         <p>May 2026 to present</p>
-        <!-- Link to the web build goes here. -->
-      </div>
+        </div>
       <div>
         <ul class="bullets">
-          <li>Ported my JavaScript web game to Unity for <strong>iOS, WebGL and macOS</strong>, with game rules verified by <strong>150+ NUnit tests</strong></li>
-          <li>Built playtesting bots that measure how each of <strong>30+ items and upgrades</strong> changes run length, so balance decisions come from data</li>
+          <li>Launched a Unity rebuild of my JavaScript game <strong>in the browser and in iOS beta with 25 TestFlight players</strong>, fixing 11 bugs in the original</li>
+          <li>Built playtesting bots that measure how each of <strong>30+ items and upgrades</strong> changes run length, with game rules verified by <strong>317+ NUnit tests</strong></li>
         </ul>
-        <p class="stack">C#, Unity 6, NUnit, JavaScript</p>
-        <img class="shot" src="assets/balls-gameplay.png" width="1398" height="900" alt="Three runs of Balls side by side: a red dragon breathing fire, gorillas punching balls, and sharks circling in a whirlpool.">
+        <p class="stack">C#, Unity 6, NUnit</p>
+        <img class="shot" src="assets/ballistic-1.jpg" width="1280" height="720" alt="A run of Ballistic with every item active: a dragon, a gorilla and a whirlpool fight around the white ball.">
       </div>
     </article>
 
@@ -145,11 +130,8 @@
         </ul>
         <p class="stack">C++, POSIX sockets</p>
       </div>
-    </article>
-  </section>
-
-  <section id="education" class="wrap section">
-    <h2>Education</h2>
+    </article></section>
+<section id="education" class="layer"><h2>Education</h2>
     <article class="entry">
       <div class="meta">
         <h3>University of Tennessee, Knoxville</h3>
@@ -157,18 +139,52 @@
       </div>
       <dl class="facts">
         <div><dt>Degree</dt><dd>B.S. in Computer Science, minor in Machine Learning</dd></div>
-        <div><dt>Coursework</dt><dd>Data Structures and Algorithms, Computer Organization, Intro to Machine Learning</dd></div>
-        <div><dt>Organizations</dt><dd>NSBE, ColorStack, Alpha Phi Alpha Fraternity, Inc.</dd></div>
+        <div><dt>Coursework</dt><dd>Data Structures and Algorithms, Intro to Deep Learning, Systems Programming</dd></div>
+        <div><dt>Organizations</dt><dd>NSBE, ColorStack, Management Leadership for Tomorrow, Alpha Phi Alpha Fraternity, Inc.</dd></div>
       </dl>
-    </article>
+    </article></section>
+
+</div>
+  <section class="panel tof" id="p-tof" aria-labelledby="h-tof" hidden>
+    <a class="back" href="#">Back to the whole tree</a>
+    <img class="logo" src="assets/tof-logo.png" width="835" height="299" alt="">
+    <h2 id="h-tof" tabindex="-1">Technology Outreach Foundation</h2>
+    <p>Hakim Sadik and I started this nonprofit in June 2024. We give students in STEM a laptop, ACT tutoring and college counseling.</p>
+    <figure><img src="assets/tof-laptops.jpg" width="1100" height="826" alt="Seven people at Middle College High School, six of them holding new laptops in their boxes."><figcaption>STEM Accelerator students with their new laptops</figcaption></figure>
+    <h3>What I’ve worked on</h3>
+    <ul><li>Supporting 9 students in 2025 and 4 more in 2026</li><li>Building a learning platform designed for 300 students</li><li>Rebuilding the website and online shop on AWS</li></ul>
+    <h3>In the news</h3>
+    <div class="pair"><figure><img src="assets/tof-live-at-9.jpg" width="1000" height="562" alt="Andrew Ellis being interviewed on the Live at 9 set."><figcaption>Talking about TOF on Live at 9</figcaption></figure>
+    <figure><img src="assets/tof-action-news-5.jpg" width="1000" height="562" alt="An instructor teaching at a whiteboard while two students watch."><figcaption>A TOF lesson on Action News 5</figcaption></figure></div>
+    <p class="row"><a class="button" href="https://www.tof24.org/donate">Donate</a><a href="https://www.tof24.org/volunteer">Volunteer</a><a href="https://www.tof24.org/">Visit tof24.org</a></p>
+  </section>
+  <section class="panel games" id="p-games" aria-labelledby="h-games" hidden>
+    <a class="back" href="#">Back to the whole tree</a>
+    <h2 id="h-games" tabindex="-1">Ballistic</h2>
+    <p>One thumb, one ball, and everything is rolling at you. It’s in beta now, on iPhone and in the browser.</p>
+    <img src="assets/ballistic-cover.jpg" width="1260" height="1000" alt="Ballistic cover art: a white ball firing a shot that bursts against an orange background.">
+    <div class="pair"><img src="assets/ballistic-1.jpg" width="1280" height="720" alt="A run with every item active: a dragon, a gorilla and a whirlpool fight around the white ball."><img src="assets/ballistic-3.jpg" width="1280" height="720" alt="Choosing an upgrade at level 1: Piercing, Shield or Big Shot."></div>
+    <p class="row"><a class="button dark" href="https://forms.gle/KBosu8vcMi4hRn4F9">Join the waitlist</a><a href="https://www.instagram.com/dr3w.exe_/">Watch the devlogs</a></p>
+  </section>
+  <section class="panel content" id="p-content" aria-labelledby="h-content" hidden>
+    <a class="back" href="#">Back to the whole tree</a>
+    <h2 id="h-content" tabindex="-1">What I post</h2>
+    <p>I document my journey as a CS student and social entrepreneur: advancing my career, exploring entrepreneurship and getting through college.</p>
+    <h3>Most watched</h3>
+    <ul class="clips"><li><a href="https://www.instagram.com/reel/DhejgZ6ssjQ/"><img src="assets/reel-act.jpg" alt="">34 on the ACT, still rejected</a><small>11.9K views</small></li><li><a href="https://www.instagram.com/reel/DUn0HVvDubY/"><img src="assets/reel-day.jpg" alt="">A fasted day in the life of a CS student</a><small>5.8K views</small></li><li><a href="https://www.instagram.com/reel/DURxkZzDNaE/"><img src="assets/reel-macbook.jpg" alt="">RIP my MacBook screen</a><small>5.7K views</small></li></ul>
+    <p class="row"><a class="button dark" href="https://www.instagram.com/dr3w.exe_/">Follow @dr3w.exe_ on Instagram</a></p>
+  </section>
+  <section class="panel contact" id="p-contact" aria-labelledby="h-contact" hidden>
+    <a class="back" href="#">Back to the whole tree</a>
+    <h2 id="h-contact" tabindex="-1">Stay in touch</h2>
+    <p>Join my contact list and I’ll email you when there’s a new game, video or way to help TOF.</p>
+    <!-- data-kit-form is the number of the Kit form that new signups go to. -->
+    <form class="join" method="post" data-kit-form="10410833" hidden><label for="email">Your email</label><div><input id="email" name="email_address" type="email" autocomplete="email" required><button class="button">Join the list</button></div><small><a href="https://kit.com/features/forms">Built with Kit</a></small></form>
+    <p class="join-note" role="status"><a href="mailto:aellis69@vols.utk.edu?subject=Add%20me%20to%20your%20contact%20list">Email me to join the list</a></p>
+    <ul class="links"><li><a href="mailto:aellis69@vols.utk.edu">Email me</a></li><li><a href="https://www.linkedin.com/in/andrew-ellis275">LinkedIn</a></li><li><a href="https://github.com/Puriti275">GitHub</a></li><li><a href="https://www.instagram.com/dr3w.exe_/">Instagram</a></li><li><a href="#work">Work and resume</a></li></ul>
   </section>
 </main>
-
-<footer class="contact">
-  <div class="wrap">
-    <h2>Contact me about internships</h2>
-    <p><a href="mailto:aellis69@vols.utk.edu">aellis69@vols.utk.edu</a></p>
-  </div>
-</footer>
+<script src="tree.js"></script>
+<script src="join.js"></script>
 </body>
 </html>
